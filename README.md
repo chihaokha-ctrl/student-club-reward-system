@@ -16,6 +16,12 @@ This project demonstrates how blockchain technology can be applied to educationa
 
 ---
 
+## Project Preview
+
+<img width="1915" height="914" alt="Screenshot 2026-06-15 173854" src="https://github.com/user-attachments/assets/5ab9445a-a496-4abd-9bea-de54a91a5d7f" />
+
+---
+
 ## Project Vision
 
 The vision of Student Club Reward Management System is to provide universities and student organizations with a decentralized and trustworthy platform for managing member participation and reward programs.
